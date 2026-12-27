@@ -1,0 +1,23 @@
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;display:grid;place-items:center;background:radial-gradient(ellipse at center,#203452,#090e1e 78%);color:#fff3ce;font: bold 14px system-ui;overflow-x:hidden}
+main{width:min(96vw,1060px,146vh);padding:10px 0}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:14px 0}
+a.brand{color:inherit;text-decoration:none}
+a.brand:hover strong{color:#6bfde2}
+strong{font-size:17px}b{display:inline-block;background:#61ebdb;color:#101a33;padding:3px 6px;transform:skew(-10deg);letter-spacing:-2px;margin-right:5px}
+button{color:inherit;background:#18253d;border:1px solid #45516a;border-radius:6px;padding:8px 12px;font:inherit;cursor:pointer}
+button:hover,button:focus-visible{border-color:#6bfde2;color:#6bfde2}button:disabled{opacity:.5}
+section{position:relative;container-type:inline-size;overflow:hidden;border:2px solid #60cfc9;border-radius:10px;box-shadow:0 20px 60px #0006;background:#090e1e}
+section:fullscreen{border:0;border-radius:0;display:grid;place-items:center}
+section:fullscreen canvas{width:min(100vw,160vh);height:auto;max-height:100vh}
+canvas{display:block;width:100%;aspect-ratio:16/10;touch-action:none;cursor:crosshair;outline:none}
+#cover{position:absolute;inset:0;display:grid;justify-items:center;align-content:center;background:radial-gradient(ellipse,#15132ade 5%,#14162a99 42%,transparent 77%);text-align:center;text-shadow:0 2px 4px #151228}
+#cover[hidden]{display:none}
+small{font:900 1.65cqw monospace;letter-spacing:.25cqw;color:#ffdf89}
+h1{font:1000 10.5cqw/.87 Impact,"Arial Black",system-ui;letter-spacing:-.45cqw;margin:2.4cqw 0 0;transform:rotate(-4deg);color:#aff760;text-shadow:0 .6cqw #396050,0 1cqw #13172c;-webkit-text-stroke:.2cqw #172238}
+i{font-style:normal;font-size:8.6cqw;color:#fff3c9}
+p{font-size:2cqw;margin:3cqw 0 2cqw}
+#start{font:900 2.2cqw system-ui;text-transform:uppercase;letter-spacing:.12cqw;border:0;color:#231628;background:#ffb13e;box-shadow:0 .5cqw #b84829;padding:1.15cqw 4cqw}
+#start:hover{background:#ffdf75}
+footer{color:#a7b5ca;font-size:13px}em{color:#60dfd1;font-style:normal}
+@media(max-width:640px){header,footer,button{font-size:11px}button{padding:6px}strong{font-size:12px}footer{justify-content:center}}
